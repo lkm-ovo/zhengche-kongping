@@ -4,7 +4,11 @@
 
 主线从一次炒股亏损开始：接手街边回收点，用第一笔回款启动生意，最终把站里的周转金攒到 ¥12,000。故事不扣除资金，也不会挡住后续扩产。
 
-## 运行
+## 直接下载游玩
+
+[下载 Windows 64 位游戏包](https://github.com/lkm-ovo/zhengche-kongping/releases/latest)。完整解压后运行 `Zhengche-Kongping.exe`，无需安装 Godot。存档 `yard-save.json` 保存在游戏目录。
+
+## 从源码运行
 
 1. 用 Godot `4.7.2` 打开 `game/project.godot`，按 `F5` 运行项目。
 2. Windows 下也可以将 `Godot_v4.7.2-stable_win64.exe` 放到 `build/engine/`，双击 `运行整车空瓶.cmd`。
